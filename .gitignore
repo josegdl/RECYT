@@ -1,0 +1,35 @@
+# Archivos compilados y carpetas de NetBeans
+/target/
+/bin/
+/out/
+/dist/
+/build/
+
+# Configuración de NetBeans (ignora la carpeta build)
+/nbproject/private/
+/nbbuild/
+
+# Logs y Archivos Temporales
+/logs/
+/*.log
+*.tmp
+*.bak
+*.swp
+*.class
+*.properties
+*.config
+
+# Archivos ejecutables y bibliotecas grandes (PARA EVITAR EL ERROR DE 100MB)
+*.exe
+*.dll
+*.app
+*.jar
+/yt-dlp
+/ffmpeg
+/rffmpeg.exe  # Asegura que el archivo de 146MB sea ignorado
+
+# Archivos de texto específicos si NO quieres subirlos
+/cookiesFile/
+/cookies_facebook
+/cookies_x
+/Stream/
